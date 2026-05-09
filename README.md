@@ -1,0 +1,1 @@
+This repo contains the binaries for the ISS300 bridge. Upon user request, the raw binary files will be pulled from this repo and uploaded to the bridge controller
